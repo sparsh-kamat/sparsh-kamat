@@ -1,10 +1,24 @@
-# 💫 About Me:
-🔭 I’m currently working on a SubcriptionTracker<br>🌱 I’m currently learning NextJS and Prisma<br>💬 Ask me about Games and Movies
+### Hi, I'm Sparsh
 
+I'm a software engineer at Visteon in Goa, India.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sparshkamat) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/sparshstwt) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kamatsparsh@gmail.com) 
+I'm moving into AI engineering, and I'm open to freelance work.
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+**Building now**
 
+- [**Instant Gallery**](https://github.com/sparsh-kamat/instant-gallery): a fast, local photo and video gallery for Windows, written in Rust. No account, no cloud.
+- **Car Manual Assistant**: answers questions about a car from its owner's manual, using retrieval and tool calling. In progress.
+
+**Earlier work**
+
+- [**Subscription Trackr**](https://github.com/sparsh-kamat/SubscriptionTrackr): tracks subscriptions across currencies and reminds you before each renewal. Next.js, Prisma, PostgreSQL. [Live demo](https://subsciptiontrackr.vercel.app/)
+- [**Prasad Constructions**](https://prasadconstructions.in): portfolio and enquiry website for a construction firm in Goa, built for a client.
+- [**Disaster Sentinel**](https://github.com/sparsh-kamat/disaster-sentinel-backend): a flood-prediction model and Gemini-written disaster reports, served from a Django REST backend. My final-year team project.
+
+**What I work with**
+
+Java, C++, Python, TypeScript, Rust. Django, Next.js, PostgreSQL. LLMs, RAG and tool calling.
+
+**Contact**
+
+[sparshkamat.in](https://sparshkamat.in) · [LinkedIn](https://linkedin.com/in/sparshkamat) · [kamatsparsh@gmail.com](mailto:kamatsparsh@gmail.com)
